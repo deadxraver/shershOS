@@ -32,9 +32,9 @@ puts:
 
 main:
   xor   ax, ax
-  mov   ds, ax
+  mov   ds, ax  ; data segment
 
-  mov   ss, ax
+  mov   ss, ax  ; stack segment
   mov   sp, BOOT_ADDR
 
   mov   si, hello_str
